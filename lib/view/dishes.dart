@@ -10,8 +10,6 @@ void main() {
 }
 
 class Dishes extends StatelessWidget {
-  int itemCount = 0;
-  List<String> cartItems = [];
   final List<MenuItem> menuItems = [
     MenuItem(
       name: 'Akara',
@@ -154,7 +152,7 @@ class MenuItemRow extends StatelessWidget {
           color: Colors.white,
           boxShadow: [
             BoxShadow(
-              color: Colors.grey.withOpacity(0.2),
+              color: Colors.grey.withValues(alpha: 0.2),
               spreadRadius: 2,
               blurRadius: 5,
               offset: Offset(0, 3),
@@ -322,7 +320,7 @@ class DishDetailsPage extends StatelessWidget {
             context.read<CartService>().addcart(movie, context);
           },
           style: ElevatedButton.styleFrom(
-            primary: Colors.green,
+            backgroundColor: Colors.green,
             shape: RoundedRectangleBorder(
               borderRadius: BorderRadius.circular(20),
             ),

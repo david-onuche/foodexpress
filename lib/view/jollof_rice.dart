@@ -1,10 +1,9 @@
 import 'dart:math';
 
 import 'package:flutter/material.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:provider/provider.dart';
 import 'package:foodexpress/service/cart_model.dart';
 import 'package:foodexpress/service/cart_service.dart';
-import 'package:foodexpress/view/cart_screen.dart';
 
 class JollofRice extends StatefulWidget {
   final String foodName;
@@ -121,7 +120,7 @@ class _JollofRiceState extends State<JollofRice> {
               context.read<CartService>().addcart(movie, context);
             },
             style: ElevatedButton.styleFrom(
-              primary: Colors.green,
+              backgroundColor: Colors.green,
               shape: RoundedRectangleBorder(
                 borderRadius: BorderRadius.circular(20),
               ),

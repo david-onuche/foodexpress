@@ -38,10 +38,11 @@ class Profile extends StatelessWidget {
                 icon: Icons.logout,
                 title: 'Logout',
                 onTap: () {
-                   Navigator.push(
-                  context,
-                  MaterialPageRoute(builder: (context) => OnboardingScreen()),
-                );
+                  Navigator.pushAndRemoveUntil(
+                    context,
+                    MaterialPageRoute(builder: (context) => OnboardingScreen()),
+                    (route) => false,
+                  );
                 },
               ),
             ],

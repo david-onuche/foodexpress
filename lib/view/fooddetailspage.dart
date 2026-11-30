@@ -35,9 +35,9 @@ class _FoodDetailsPageState extends State<FoodDetailsPage> {
             Container(
               width: double.infinity,
               height: 200,
-             // child: Image.asset(
-                //'asset/imgs/jollof_rice.png',
-                //fit: BoxFit.fill,
+              // child: Image.asset(
+              //'asset/imgs/jollof_rice.png',
+              //fit: BoxFit.fill,
               //),
             ),
             SizedBox(height: 16),
@@ -67,7 +67,7 @@ class _FoodDetailsPageState extends State<FoodDetailsPage> {
           ElevatedButton(
             onPressed: _addToCart,
             style: ElevatedButton.styleFrom(
-              primary: Colors.green,
+              backgroundColor: Colors.green,
               shape: RoundedRectangleBorder(
                 borderRadius: BorderRadius.circular(20),
               ),

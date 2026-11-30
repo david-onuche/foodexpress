@@ -119,7 +119,7 @@ class _AsunState extends State<Asun> {
               context.read<CartService>().addcart(movie, context);
             },
             style: ElevatedButton.styleFrom(
-              primary: Colors.green,
+              backgroundColor: Colors.green,
               shape: RoundedRectangleBorder(
                 borderRadius: BorderRadius.circular(20),
               ),

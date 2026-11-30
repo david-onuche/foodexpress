@@ -54,9 +54,7 @@ class _SellersScreenState extends State<SellersScreen> {
             ElevatedButton(
               onPressed: () {
                 // Handle registration button press
-                String name = _nameController.text;
-                String email = _emailController.text;
-                String password = _passwordController.text;
+                debugPrint('Registering seller: ${_nameController.text}, ${_emailController.text}');
                 // Perform seller registration logic here
               },
               child: Text('Register'),

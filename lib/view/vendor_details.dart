@@ -70,8 +70,8 @@ class VendorDetails extends StatelessWidget {
                   );
                 },
                 style: ElevatedButton.styleFrom(
-                  primary: Colors.green,
-                  onPrimary: Colors.black,
+                  foregroundColor: Colors.black,
+                  backgroundColor: Colors.green,
                   textStyle: TextStyle(fontSize: 18),
                   minimumSize: Size(350, 50),
                   shape: RoundedRectangleBorder(

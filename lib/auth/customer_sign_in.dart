@@ -45,8 +45,7 @@ class _CustomerSignInScreenState extends State<CustomerSignInScreen> {
             ElevatedButton(
               onPressed: () {
                 // Handle sign-in button press
-                String email = _emailController.text;
-                String password = _passwordController.text;
+                debugPrint('Signing in customer: ${_emailController.text}');
                 // Perform sign-in validation or authentication here
               },
               child: Text('Sign In'),

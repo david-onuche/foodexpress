@@ -137,8 +137,8 @@ class _VendorFirstScreenState extends State<VendorFirstScreen> {
                 );
               },
               style: ElevatedButton.styleFrom(
-                onPrimary: Colors.black,
-                primary: Colors.green,
+                foregroundColor: Colors.black,
+                backgroundColor: Colors.green,
                 shape: RoundedRectangleBorder(
                   borderRadius: BorderRadius.circular(30.0),
                 ),

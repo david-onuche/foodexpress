@@ -14,9 +14,7 @@ import 'package:foodexpress/view/jollof_rice.dart';
 import 'package:foodexpress/view/pepper_soup.dart';
 import 'package:foodexpress/view/promo.dart';
 import 'package:foodexpress/view/restaurant.dart';
-import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'cart_screen.dart';
 
 class HomeScreen extends StatelessWidget {
   @override
@@ -106,7 +104,7 @@ class HomeScreen extends StatelessWidget {
                   fontWeight: FontWeight.bold,
                 ),
               ),
-              SizedBox(width: 200),
+              Spacer(),
               TextButton(
                   onPressed: () {
                     Navigator.push(
@@ -169,7 +167,7 @@ class HomeScreen extends StatelessWidget {
                   fontWeight: FontWeight.bold,
                 ),
               ),
-              SizedBox(width: 200),
+              Spacer(),
               TextButton(
                   onPressed: () {
                     Navigator.push(

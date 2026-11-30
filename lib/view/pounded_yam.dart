@@ -1,7 +1,7 @@
 import 'dart:math';
 
 import 'package:flutter/material.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:provider/provider.dart';
 import 'package:foodexpress/service/cart_model.dart';
 import 'package:foodexpress/service/cart_service.dart';
 
@@ -120,7 +120,7 @@ class _PoundedYamState extends State<PoundedYam> {
               context.read<CartService>().addcart(movie, context);
             },
             style: ElevatedButton.styleFrom(
-              primary: Colors.green,
+              backgroundColor: Colors.green,
               shape: RoundedRectangleBorder(
                 borderRadius: BorderRadius.circular(20),
               ),

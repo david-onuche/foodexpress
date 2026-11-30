@@ -1,8 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_svg/flutter_svg.dart';
-import 'package:foodexpress/auth/customer_sign_in.dart';
 import 'package:foodexpress/auth/onboarding_screen.dart';
-import 'package:foodexpress/auth/sellers%20login.dart';
 import 'package:foodexpress/utils/colors.dart';
 
 class WelcomeScreen extends StatelessWidget {
@@ -27,13 +24,12 @@ class WelcomeScreen extends StatelessWidget {
                 onPressed: () {
                   Navigator.push(
                     context,
-                    MaterialPageRoute(
-                        builder: (context) => OnboardingScreen()),
+                    MaterialPageRoute(builder: (context) => OnboardingScreen()),
                   );
                 },
                 style: ElevatedButton.styleFrom(
-                  onPrimary: AppColor.white,
-                  primary: AppColor.black,
+                  foregroundColor: AppColor.white,
+                  backgroundColor: AppColor.black,
                   shape: RoundedRectangleBorder(
                     borderRadius: BorderRadius.circular(30.0),
                   ),

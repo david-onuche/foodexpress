@@ -1,7 +1,7 @@
 import 'dart:math';
 
 import 'package:flutter/material.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:provider/provider.dart';
 import 'package:foodexpress/service/cart_model.dart';
 
 import '../service/cart_service.dart';
@@ -11,8 +11,7 @@ class Akara extends StatefulWidget {
   final String imagePath;
   final double price;
 
-  Akara(
-      {required this.foodName, required this.imagePath, required this.price});
+  Akara({required this.foodName, required this.imagePath, required this.price});
 
   @override
   _AkaraState createState() => _AkaraState();
@@ -121,7 +120,7 @@ class _AkaraState extends State<Akara> {
               context.read<CartService>().addcart(movie, context);
             },
             style: ElevatedButton.styleFrom(
-              primary: Colors.green,
+              backgroundColor: Colors.green,
               shape: RoundedRectangleBorder(
                 borderRadius: BorderRadius.circular(20),
               ),

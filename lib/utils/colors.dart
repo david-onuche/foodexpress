@@ -9,5 +9,4 @@ class AppColor {
   static Color white = Colors.white;
   static Color success = Color(0xFF009A46);
   static Color app_grey = Color(0xFFC4C4C4);
-
 }

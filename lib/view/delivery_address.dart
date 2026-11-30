@@ -79,7 +79,6 @@ class _DeliveryAddressState extends State<DeliveryAddress> {
             ElevatedButton(
               onPressed: () {
                 if (currentLocation.isNotEmpty) {
-                  String selectedLocation = currentLocation;
                   Navigator.pushReplacement(
                     context,
                     MaterialPageRoute(
@@ -116,21 +115,34 @@ class _DeliveryAddressState extends State<DeliveryAddress> {
 
   void getCurrentLocation() async {
     try {
+      if (!await Geolocator.isLocationServiceEnabled()) {
+        throw Exception('Location services are disabled.');
+      }
+      var permission = await Geolocator.checkPermission();
+      if (permission == LocationPermission.denied) {
+        permission = await Geolocator.requestPermission();
+      }
+      if (permission == LocationPermission.denied ||
+          permission == LocationPermission.deniedForever) {
+        throw Exception('Location permission was denied.');
+      }
       Position position = await Geolocator.getCurrentPosition(
-        desiredAccuracy: LocationAccuracy.high,
+        locationSettings: const LocationSettings(accuracy: LocationAccuracy.high),
       );
+      if (!mounted) return;
       setState(() {
         currentLocation =
             'Lat: ${position.latitude}, Long: ${position.longitude}';
       });
     } catch (e) {
       print('Error: $e');
+      if (!mounted) return;
       showDialog(
         context: context,
         builder: (BuildContext context) {
           return AlertDialog(
             title: Text('Error'),
-            content: Text('Failed to get location.'),
+            content: Text('Failed to get location. Check your location settings and permissions.'),
             actions: [
               TextButton(
                 child: Text('OK'),

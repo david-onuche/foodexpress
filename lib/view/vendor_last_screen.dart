@@ -1,7 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:foodexpress/auth/sign_up_screen.dart';
-import 'package:foodexpress/common_widgets/bottom_nav.dart';
-import 'package:foodexpress/view/home.dart';
 
 class VendorLastScreen extends StatefulWidget {
   const VendorLastScreen({Key? key}) : super(key: key);
@@ -109,8 +107,8 @@ class _VendorLastScreenState extends State<VendorLastScreen> {
                   });
                 },
                 style: ElevatedButton.styleFrom(
-                  primary: Colors.green,
-                  onPrimary: Colors.black,
+                  foregroundColor: Colors.black,
+                  backgroundColor: Colors.green,
                   textStyle: TextStyle(fontSize: 18),
                   minimumSize: Size(350, 50),
                   shape: RoundedRectangleBorder(

@@ -113,13 +113,13 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
   Widget _buildButtonBar() {
     return Column(
       children: [
-        ButtonBar(
+        OverflowBar(
           alignment: MainAxisAlignment.spaceBetween,
           children: [
             ElevatedButton(
               style: ButtonStyle(
-                backgroundColor: MaterialStateProperty.all(Colors.grey),
-                shape: MaterialStateProperty.all<RoundedRectangleBorder>(
+                backgroundColor: WidgetStateProperty.all(Colors.grey),
+                shape: WidgetStateProperty.all<RoundedRectangleBorder>(
                   RoundedRectangleBorder(
                     borderRadius: BorderRadius.circular(18.0),
                   ),
@@ -142,8 +142,8 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
             ),
             ElevatedButton(
               style: ButtonStyle(
-                backgroundColor: MaterialStateProperty.all(Colors.green),
-                shape: MaterialStateProperty.all<RoundedRectangleBorder>(
+                backgroundColor: WidgetStateProperty.all(Colors.green),
+                shape: WidgetStateProperty.all<RoundedRectangleBorder>(
                   RoundedRectangleBorder(
                     borderRadius: BorderRadius.circular(18.0),
                   ),
